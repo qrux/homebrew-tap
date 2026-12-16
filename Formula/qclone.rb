@@ -3,8 +3,8 @@
 class Qclone < Formula
   desc "Prettier local rclone: cleaner syntax, adaptive parallelism, degraded-SSD rescue"
   homepage "https://github.com/qrux/qclone"
-  url "https://github.com/qrux/qclone/archive/refs/tags/v0.9.2.tar.gz"
-  sha256 "f2abefe9c7e87a433c9c75fef0931188ceb6da58c975b04cf78da78b0e583c32"
+  url "https://github.com/qrux/qclone/archive/refs/tags/v0.9.3.tar.gz"
+  sha256 "44fcba0be7d65643c1338718ae37dd665b89e124a432efad4c8a94ceaacaf1b2"
   license "Apache-2.0"
 
   depends_on :macos
