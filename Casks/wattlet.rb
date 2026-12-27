@@ -1,8 +1,8 @@
 # Written by Wattlet's `make release` from release/wattlet.rb.in in the Wattlet
 # source; change that file, not this one.
 cask "wattlet" do
-  version "0.1.0"
-  sha256 "30df585a056020f6a1f1174bcac869c5d2c34e3d263838830d0bfa3d2b3de743"
+  version "0.1.1"
+  sha256 "142abca0dd6254b221bad8e868a85a772b5a14abd924f5d941ae99cb3aad5916"
 
   url "https://github.com/qrux/homebrew-tap/releases/download/wattlet-v#{version}/Wattlet-#{version}.zip"
   name "Wattlet"
